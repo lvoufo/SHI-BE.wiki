@@ -14,8 +14,13 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 ***
 
 NOTE: Each entry follows the following format:
-* \[Protege Name\] (w/ \[Mentor(s) name\])
-
+* \[Protege Name\] (w/ \[Mentor(s) name\])   
   \[1-2 lines description, followed by link to more info\]
+
+### Example: ###
+* Larisse Voufo (w/ Mary Ann Leung)   
+   Building sustainable solutions for diversity and inclusion in the fields of Science and Technology. http://shinstitute.org/ 
+* Larisse Voufo (w/ Andrew Lumsdaine from [CREST](https://www.crest.iu.edu/), Indiana University)  
+   Making C++ templates safer one day at a time! \[ https://www.crest.iu.edu/projects/conceptcpp/ |  https://gitlab.crest.iu.edu/lvoufo/conceptclang \].
 
 ***
