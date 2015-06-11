@@ -1,4 +1,11 @@
-Welcome to the SHI-BE wiki!
+**Welcome to the SHI-BE wiki!**
 
-1. Sign up as a collaborator
-2. Update the wiki and project pages with all the cool stuff you've been up to.
+We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some ongoing projects:
+
+* ...
+* ...
+* ...
+
+NOTE: Each entry follows the following format:
+* [Protege Name] (w/ [Mentor(s) name])
+  [1-2 lines description, followed by link to more info]
