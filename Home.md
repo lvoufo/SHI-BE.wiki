@@ -21,6 +21,6 @@ NOTE: Each entry follows the following format:
 * Larisse Voufo (w/ Mary Ann Leung)   
    Building sustainable solutions for diversity and inclusion in the fields of Science and Technology. http://shinstitute.org/ 
 * Larisse Voufo (w/ Andrew Lumsdaine from [CREST](https://www.crest.iu.edu/), Indiana University)  
-   Making C++ templates safer one day at a time! \[ https://www.crest.iu.edu/projects/conceptcpp/ |  https://gitlab.crest.iu.edu/lvoufo/conceptclang \].
+   Making C++ templates safer one day at a time! https://www.crest.iu.edu/projects/conceptcpp/ (Repos: https://gitlab.crest.iu.edu/lvoufo/conceptclang).
 
 ***
