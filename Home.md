@@ -6,7 +6,12 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 * ...
 * ...
 
+
+***
+
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])
 
   \[1-2 lines description, followed by link to more info\]
+
+***
