@@ -2,6 +2,8 @@
 
 **Welcome to the SHI-BE wiki!**
 
+***
+
 We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some ongoing projects:
 
 * ...
