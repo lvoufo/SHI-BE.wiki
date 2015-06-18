@@ -7,7 +7,7 @@
 We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some ongoing projects (to be filled in by program participants):
 
 * Melissa Romanus
-  * Exascale Data Management for Scientific Workflows [DataSpaces](http://www.dataspaces.org)
+  * Exascale Data Management for Scientific Workflows, part of the [DataSpaces](http://www.dataspaces.org) team
   * Girls in STEM Outreach with [AAUW](http://www.aauw.org/) for students grades 6-8 
 * ...
 * ...
