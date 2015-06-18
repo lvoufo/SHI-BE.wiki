@@ -8,7 +8,8 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 * Melissa Romanus
   * Exascale Data Management for Scientific Workflows, part of the [DataSpaces](http://www.dataspaces.org) team
-  * Girls in STEM Outreach with [AAUW](http://www.aauw.org/) for students grades 6-8 
+    * Still searching for large-scale scientific workflows in Computational Biology (if anyone knows of any!)
+  * Girls in STEM Outreach with [AAUW](http://www.aauw.org/) for students grades 6-8
 * ...
 * ...
 
