@@ -22,7 +22,7 @@ NOTE: Each entry follows the following format:
 
 ### Examples: ###
 * Larisse Voufo (w/ Mary Ann Leung)   
-   Building sustainable solutions for diversity and inclusion in the fields of Science and Technology. http://shinstitute.org/ 
+   Building sustainable solutions for diversity and inclusion in STEM fields. http://shinstitute.org/ 
 * Larisse Voufo (w/ Andrew Lumsdaine from [CREST](http://www.crest.iu.edu/), Indiana University)  
    Making C++ templates safer one day at a time! http://www.crest.iu.edu/projects/conceptcpp/ (Repository: http://gitlab.crest.iu.edu/lvoufo/conceptclang).
 
