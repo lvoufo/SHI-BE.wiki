@@ -15,6 +15,10 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 
 ***
+Joseph Emelike
+My team and I are developing a graphical user interface for the Soil and Water Assessment Tool(SWAT) at the University of Maryland in Baltimore County's High Performance Computing Research Experience for Undergraduates. Our team is aiming to make SWAT a user friendly tool that can predict the amount of rainfall in the Missouri River Basin for the next year, based on the climatic data accumulated over past years.
+
+http://hpcreu.umbc.edu/summer2015/projects/team-2/
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
