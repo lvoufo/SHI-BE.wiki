@@ -10,8 +10,6 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
   * Exascale Data Management for Scientific Workflows, part of the [DataSpaces](http://www.dataspaces.org) team
     * Still searching for large-scale scientific workflows in Computational Biology (if anyone knows of any!)
   * Girls in STEM Outreach with [AAUW](http://www.aauw.org/) for students grades 6-8
-* ...
-* ...
 
 * **Joseph Emelike**
   * My team and I are developing a graphical user interface for the Soil and Water Assessment Tool(SWAT) at the  University of Maryland in Baltimore County's High Performance Computing Research Experience for Undergraduates. Our team is aiming to make SWAT a user friendly tool that can predict the amount of rainfall in the Missouri River Basin for the next year, based on the climatic data accumulated over past years. http://hpcreu.umbc.edu/summer2015/projects/team-2/*
