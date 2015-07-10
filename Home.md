@@ -19,6 +19,16 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 http://hpcreu.umbc.edu/summer2015/projects/team-2/*
 ***
 
+* **Matthew Otten**
+  * NEKCEM - A computational electromagnetics solver - https://trac.mcs.anl.gov/projects/NEKCEM
+    * Developing OpenACC accelerated version of NEKCEM for both Maxwell and Drift Diffusion equations
+    * Developing general, multi-paradigm communication library
+    * Applications include solar cells and beam modelling
+  * Open Quantum Systems
+    * Developing new large scale open quantum systems solver
+    * Applications include quantum optics, quantum computing, and nanotechnology
+  * CHAMP QMC code - Quantum Monte Carlo ab initio electronic structure code - http://pages.physics.cornell.edu/~cyrus/champ.html
+    * Developing new Diffusion Monte Carlo features
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
