@@ -29,6 +29,8 @@ http://hpcreu.umbc.edu/summer2015/projects/team-2/*
     * Applications include quantum optics, quantum computing, and nanotechnology
   * CHAMP QMC code - Quantum Monte Carlo ab initio electronic structure code - http://pages.physics.cornell.edu/~cyrus/champ.html
     * Developing new Diffusion Monte Carlo features
+    * Optimizing parallel efficiency of current featurs
+    * Applications include detailed studies of electronic structure, batteries, and nanotechnology
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
