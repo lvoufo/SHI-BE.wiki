@@ -27,8 +27,10 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
     * Optimizing parallel efficiency of current featurs
     * Applications include detailed studies of electronic structure, batteries, and quantum chemistry
 
-***Ogochukwu Eburuoh (Sally Ellingson)***
-  *Implementing open-source electronic health record systems in rural Nigeria
+***Ogochukwu Eburuoh (Sally Ellingson)***    
+
+  *Implementing open-source electronic health record systems in rural Nigeria    
+
    http://ogoeburuoh.wix.com/healthit
 
 NOTE: Each entry follows the following format:
