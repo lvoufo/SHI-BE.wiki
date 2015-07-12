@@ -34,7 +34,7 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 * **Christopher Cook** 
 
-  * EON Reality - I am creating and programing 3D objects to run in 3D animations. We are creating virtual reality scenes. 
+  * EON Reality - I am creating and programing 3D objects to run in 3D animations. We are creating virtual reality scenes. http://www.eonreality.com/about-eon/
 
 ***
 
