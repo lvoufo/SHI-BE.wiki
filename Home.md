@@ -39,6 +39,10 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 ***
 
+* **Janette Garcia**
+    * Developing educational python programs which will run on Blue Waters with the intention to improve the learning experience of future generations on science as well as on using a supercomputer
+   * IgniteCS outreach program sponsored by Google at The Association For Computing Machinery On Women (ACM-W) chapter located in the Rio Grande Valley. To learn more go to https://medium.com/@janetteg/association-for-computing-machinery-on-women-b0ad872bff81 
+
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
   \[1-2 lines description, followed by link to more info\]
