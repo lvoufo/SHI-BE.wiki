@@ -32,6 +32,11 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
   * Implementing open-source electronic health record systems in rural Nigeria. 
    http://ogoeburuoh.wix.com/healthit
 
+
+* ** Christopher Cook **
+
+  * EON Reality - I am creating and programing 3D objects to run in 3D animations. We are creating virtual reality scenes. 
+
 ***
 
 NOTE: Each entry follows the following format:
