@@ -32,7 +32,6 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
   * Implementing open-source electronic health record systems in rural Nigeria. 
    http://ogoeburuoh.wix.com/healthit
 
-
 * **Christopher Cook** 
 
   * EON Reality - I am creating and programing 3D objects to run in 3D animations. We are creating virtual reality scenes. 
@@ -41,7 +40,7 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 * **Janette Garcia**
    * Developing educational python programs which will run on Blue Waters with the intention to improve the learning experience of future generations on science as well as on using a supercomputer
-   * Led IgniteCS outreach program sponsored by Google at The Association For Computing Machinery On Women (ACM-W) chapter located in the Rio Grande Valley. 
+   * Led IgniteCS outreach program sponsored by Google at The Association For Computing Machinery On Women (ACM-W) chapter located in the Rio Grande Valley 
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
