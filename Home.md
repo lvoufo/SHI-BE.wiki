@@ -42,6 +42,7 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 * **Eric Valenzuela**
   * Using C++ & Particle Physics library ROOT to study the feasibility of using stochastic origin ensemble (SOE) algorithm for reconstructing images of secondary gammas emitted during proton radiotherapy. Research focuses on applying parallel computing techniques for optimizing experimental image reconstruction speed using a hybrid OpenMP/MPI based approach on the UMBC High Performance Computing Facility. 
+  * http://hpcreu.umbc.edu/summer2015/projects/team-7/
 
 * **Jonathan Blanco**
   * Supporting the Database team at KSC through the development of ConOps for the configuration management of the clients database system. Helping create automated tasks for ease of use of data analysis for the end-user.  
