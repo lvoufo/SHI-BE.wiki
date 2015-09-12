@@ -46,6 +46,7 @@ We are celebrating our 3-month milestone since [SIAM-CSE15](siam.org/meetings/cs
 
 * **Jonathan Blanco**
   * Supporting the Database team at KSC through the development of ConOps for the configuration management of the clients database system. Helping create automated tasks for ease of use of data analysis for the end-user.  
+
 ***
 
 NOTE: Each entry follows the following format:
