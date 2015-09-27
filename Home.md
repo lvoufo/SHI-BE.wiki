@@ -4,7 +4,7 @@
 
 ***
 
-We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#SampleEntry).
+We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#Recommended Entry Format).
 
 * [6-to-9-Month Milestones](#SIAMCSE15-6-9-Mos).
 * [3-Month Milestones](#SIAMCSE15-3Mos).
@@ -61,7 +61,7 @@ We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/
 
 ***
 
-# Sample Entries [SampleEntry] #
+# Recommended Entry Format
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
