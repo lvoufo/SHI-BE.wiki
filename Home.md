@@ -7,16 +7,16 @@
 We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#Recommended Entry Format).
 
 * [6-to-9-Month Milestones](#SIAMCSE15-6-9-Mos).
-* [3-Month Milestones](#SIAMCSE15-3Mos).
+* [3-Month Milestones](#siam-cse15-3-month-milestones).
 
 ***
 
-# SIAM-CSE15: 6-to-9-Month Milestones [SIAMCSE15-6-to-9Mos] #
+# SIAM-CSE15: 6-to-9-Month Milestones #
 
 
 *** 
 
-# SIAM-CSE15: 3-Month Milestones [SIAMCSE15-3Mos] #
+# SIAM-CSE15: 3-Month Milestones #
 
 * **Melissa Romanus**
   * Exascale Data Management for Scientific Workflows, part of the [DataSpaces](http://www.dataspaces.org) team
