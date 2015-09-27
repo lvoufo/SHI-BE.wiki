@@ -1,6 +1,4 @@
-**Welcome to the [SHI-BE](http://shinstitute.org/) wiki!**
-
-***
+### **Welcome to the [SHI-BE](http://shinstitute.org/) wiki!**
 
 We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#recommended-entry-format).
 
