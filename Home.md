@@ -4,19 +4,19 @@
 
 ***
 
-We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#Recommended Entry Format).
+We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/cse15/) in Salt Lake City, Utah. Below are some updates (filled in by program participants). For newcomers to this wiki, please find the recommended format for each entry [here](#recommended-entry-format).
 
-* [6-to-9-Month Milestones](#SIAMCSE15-6-9-Mos).
+* [6-to-9-Month Milestones](#siam-cse15-6-to-9-month-milestones).
 * [3-Month Milestones](#siam-cse15-3-month-milestones).
 
 ***
 
-# SIAM-CSE15: 6-to-9-Month Milestones #
+## SIAM-CSE15: 6-to-9-Month Milestones
 
 
 *** 
 
-# SIAM-CSE15: 3-Month Milestones #
+## SIAM-CSE15: 3-Month Milestones
 
 * **Melissa Romanus**
   * Exascale Data Management for Scientific Workflows, part of the [DataSpaces](http://www.dataspaces.org) team
@@ -61,7 +61,7 @@ We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/
 
 ***
 
-# Recommended Entry Format
+## Recommended Entry Format
 
 NOTE: Each entry follows the following format:
 * \[Protege Name\] (w/ \[Mentor(s) name\])   
