@@ -1,6 +1,4 @@
-![](http://shinstitute.org/wp-content/uploads/2014/11/SustainableHorizonsInstitute_Logo21.gif)
-
-**Welcome to the SHI-BE wiki!**
+**Welcome to the [SHI-BE](http://shinstitute.org/) wiki!**
 
 ***
 
