@@ -49,8 +49,8 @@ We are periodically celebrating milestones since [SIAM-CSE15](siam.org/meetings/
    * Led IgniteCS outreach program sponsored by Google at The Association For Computing Machinery On Women (ACM-W) chapter located in the Rio Grande Valley 
 
 * **Eric Valenzuela**
-  * Using C++ & Particle Physics library ROOT to study the feasibility of using stochastic origin ensemble (SOE) algorithm for reconstructing images of secondary gammas emitted during proton radiotherapy. Research focuses on applying parallel computing techniques for optimizing experimental image reconstruction speed using a hybrid OpenMP/MPI based approach on the UMBC High Performance Computing Facility. 
-  * http://hpcreu.umbc.edu/summer2015/projects/team-7/
+  * Successfully ported a CPU implementation of a Stochastic Origin Ensemble (SOE) algorithm into a hybrid CPU/GPU architecture. The SOE C++ code provided by Dr. Dennis Mackin, can now run on any NVIDIA GPU with sufficient compute capabilities.
+  * http://userpages.umbc.edu/~gobbert/papers/REU2015Team7.pdf
 
 * **Jonathan Blanco**
   * Supporting the Database team at KSC through the development of ConOps for the configuration management of the clients database system. Helping create automated tasks for ease of use of data analysis for the end-user.  
